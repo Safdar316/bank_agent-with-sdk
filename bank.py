@@ -9,7 +9,7 @@ from pydantic import BaseModel
 import asyncio
 enable_verbose_stdout_logging()
 # Gemini API Key (normally from .env)
-gemini_api_key = "AIzaSyDLndlBHhf3sG0OQVsSl0TO83c6_VrHLoQ"
+gemini_api_key = "put your Gemini_api_key"
 
 # Set up Gemini client
 external_client = AsyncOpenAI(
